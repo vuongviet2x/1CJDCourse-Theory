@@ -263,13 +263,19 @@
 			<CommonModule>CommonServerCall</CommonModule>
 			<CommonModule>CommonServerPrivileged</CommonModule>
 			<CommonModule>Sales</CommonModule>
+			<FunctionalOption>UseCharacteristics</FunctionalOption>
+			<FunctionalOption>CompanyPrefix</FunctionalOption>
+			<FunctionalOption>UseContracts</FunctionalOption>
+			<FunctionalOption>UseCounterparties</FunctionalOption>
+			<FunctionalOptionsParameter>Company</FunctionalOptionsParameter>
 			<CommonCommand>CalculateCost</CommonCommand>
 			<CommonCommand>CalculateFinancialResult</CommonCommand>
 			<CommandGroup>SalesCalculations</CommandGroup>
 			<Constant>DefaultCompany</Constant>
 			<Constant>DefaultBankAccount</Constant>
+			<Constant>UseCharacteristics</Constant>
 			<CommonForm>WelcomeForm</CommonForm>
-			<CommonForm>DefaultValues</CommonForm>
+			<CommonForm>ApplicationSettings</CommonForm>
 			<Catalog>BankAccounts</Catalog>
 			<Catalog>Banks</Catalog>
 			<Catalog>Carriers</Catalog>
@@ -297,6 +303,7 @@
 			<Enum>CharacteristicsObjectTypes</Enum>
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
 			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
+			<InformationRegister>CompanyAccountingSettings</InformationRegister>
 			<AccumulationRegister>GoodsInWarehouses</AccumulationRegister>
 			<AccumulationRegister>Sales</AccumulationRegister>
 			<ChartOfCharacteristicTypes>AdditionalAttributesAndProperties</ChartOfCharacteristicTypes>

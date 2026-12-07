@@ -2,6 +2,22 @@
 &AtServer
 Procedure OnCreateAtServer(Cancel, StandardProcessing)
 
+	SetFunctionalOptionParameters();
+	
+EndProcedure
+
+&AtClient
+Procedure CompanyOnChange(Item)
+	
+	OnCompanyChangeAtServer();
+	
+EndProcedure
+
+&AtServer
+Procedure OnCompanyChangeAtServer()
+
+	SetFunctionalOptionParameters();
+
 EndProcedure
 
 &AtClient
@@ -122,5 +138,16 @@ Procedure ServicesChoiceProcessing(Item, SelectedValue, StandardProcessing)
 		NewRow.Product = SelectedValue;
 		NewRow.Quantity = 1;
 	EndIf;
+	
+EndProcedure
+
+
+
+&AtServer
+Procedure SetFunctionalOptionParameters()
+	
+	FunctionalOptionParatemets = New Structure("Company", Object.Company);
+	
+	SetFormFunctionalOptionParameters(FunctionalOptionParatemets);
 	
 EndProcedure

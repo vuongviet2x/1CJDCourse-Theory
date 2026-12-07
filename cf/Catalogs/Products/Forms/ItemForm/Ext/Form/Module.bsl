@@ -1,7 +1,9 @@
 ﻿
 &AtClient
 Procedure OnOpen(Cancel)
+	
 	ChangeVisibilityOfWeightPromotional();
+	
 EndProcedure
 
 &AtClient

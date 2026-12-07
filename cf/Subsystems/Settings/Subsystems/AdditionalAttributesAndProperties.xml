@@ -19,7 +19,6 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ObjectsPropertiesValues</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCharacteristicTypes.AdditionalAttributesAndProperties</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ObjectsCharacteristicValues</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">3d1ac74c-bb0a-41b2-b52d-1bd27a2a7d61</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

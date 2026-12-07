@@ -119,6 +119,9 @@
 							<MaxWidth>32</MaxWidth>
 							<ContextMenu name="CompanyContextMenu" id="8"/>
 							<ExtendedTooltip name="CompanyExtendedTooltip" id="9"/>
+							<Events>
+								<Event name="OnChange">CompanyOnChange</Event>
+							</Events>
 						</InputField>
 						<InputField name="Warehouse" id="139">
 							<DataPath>Object.Warehouse</DataPath>

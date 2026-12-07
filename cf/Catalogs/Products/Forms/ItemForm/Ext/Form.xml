@@ -57,7 +57,4 @@
 			<SavedData>true</SavedData>
 		</Attribute>
 	</Attributes>
-	<Commands>
-		<Command name="Command1" id="1"/>
-	</Commands>
 </Form>

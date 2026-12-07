@@ -16,7 +16,7 @@ Procedure Posting(Cancel, PostingMode)
 	
 	For Each CurRowProducts In Products Do
 		Record = RegisterRecords.GoodsInWarehouses.Add();
-		Record.RecordType = AccumulationRecordType.Receipt;
+		Record.RecordType = AccumulationRecordType.Expense;
 		Record.Period = Date;
 		Record.Product = CurRowProducts.Product;
 		Record.Warehouse = Warehouse;
@@ -37,7 +37,7 @@ Procedure Posting(Cancel, PostingMode)
 		Record.Customer = Customer;
 		Record.Amount = CurRowServices.Amount;
 	EndDo;
-	
+
 EndProcedure
 
 Procedure FillCheckProcessing(Cancel, CheckedAttributes)
@@ -116,3 +116,33 @@ Procedure FillProductAndServices(ProductsAndServices)
 	Services.Load(Results[1].Unload());
 	
 EndProcedure
+
+Procedure CheckGoodsInWarehouseBalance(Cancel)
+
+	Query = New Query;
+	Query.Text = 
+	"SELECT
+	|	GoodsInWarehousesBalance.Product AS Product,
+	|	GoodsInWarehousesBalance.QuantityBalance AS Quantity
+	|FROM
+	|	AccumulationRegister.GoodsInWarehouses.Balance(
+	|			&Period,
+	|			Product IN (&Products)
+	|				AND Warehouse = &Warehouse) AS GoodsInWarehousesBalance
+	|WHERE
+	|	GoodsInWarehousesBalance.QuantityBalance < 0";
+
+	Query.SetParameter("Period", New Boundary(PointInTime(), BoundaryType.Including));
+	Query.SetParameter("Products", Products.UnloadColumn("Product"));
+	Query.SetParameter("Warehouse", Warehouse);
+	
+	Selection = Query.Execute().Select();
+	While Selection.Next() Do
+		Message(
+			StrTemplate("Not enough %1 units of product %2 in the warehouse %3", - Selection.Quantity, Selection.Product, Warehouse)
+		);
+		Cancel = True;
+	EndDo;
+	
+EndProcedure
+

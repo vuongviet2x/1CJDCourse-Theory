@@ -23,6 +23,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.PersonnelChange</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.OperationKindsPersonnelChange</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.CompaniesResponsiblePersons</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.CompanyAccountingSettings</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">FunctionalOption.CompanyPrefix</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
