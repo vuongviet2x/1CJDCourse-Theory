@@ -255,8 +255,6 @@
 			<CommonPicture>SalesSubsystem</CommonPicture>
 			<CommonPicture>SettingsSubsystem</CommonPicture>
 			<CommonPicture>PurchasesSubsystem</CommonPicture>
-			<Role>Accountant</Role>
-			<Role>SalesManager</Role>
 			<CommonModule>CommonClient</CommonModule>
 			<CommonModule>CommonServer</CommonModule>
 			<CommonModule>CommonClientServer</CommonModule>
@@ -303,6 +301,7 @@
 			<Enum>ProductTypes</Enum>
 			<Enum>SalesInvoiceStates</Enum>
 			<Enum>CharacteristicsObjectTypes</Enum>
+			<Report>Sales</Report>
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
 			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
 			<InformationRegister>CompanyAccountingSettings</InformationRegister>

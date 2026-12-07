@@ -8,5 +8,5 @@ Procedure SessionParametersSetting(RequiredParameters)
 	Else
 		// This session is started not in a backgroung job
 	EndIf;
-	
+
 EndProcedure
