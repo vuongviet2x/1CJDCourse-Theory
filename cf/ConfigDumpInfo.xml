@@ -64,8 +64,8 @@
 			<Metadata name="Document.SalesInvoice.TabularSection.Products.Attribute.Quantity" id="d16ed5ef-ec50-4754-a08f-f2fb917b389a"/>
 			<Metadata name="Document.SalesInvoice.Attribute.Customer" id="e7b9d0d8-1e16-467b-9924-9f350cdb99f9"/>
 		</Metadata>
-		<Metadata name="Document.SalesInvoice.Form.DocumentForm" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7" configVersion="106ccecf60baf14695b39a6bf8cda20100000000"/>
-		<Metadata name="Document.SalesInvoice.Form.DocumentForm.Form" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7.0" configVersion="9a406c50b34af341b7ec2517a3acbab000000000"/>
+		<Metadata name="Document.SalesInvoice.Form.DocumentForm" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7" configVersion="201faf12e7c22f4ca759ce6a10aea7b100000000"/>
+		<Metadata name="Document.SalesInvoice.Form.DocumentForm.Form" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7.0" configVersion="d4a57fafc3c6cb488335028cd4b1d1bb00000000"/>
 		<Metadata name="Document.SalesInvoice.ObjectModule" id="1f054a81-c1fa-44fc-8112-80ef4c2ccb23.0" configVersion="2a56bf1ccb6da5448f87149d3684564b00000000"/>
 		<Metadata name="Enum.Gender" id="b1a8fd37-924f-492a-843e-cd2460baee7c" configVersion="c048a23401744c4fb4d4a04fc5c1af8f00000000">
 			<Metadata name="Enum.Gender.EnumValue.Female" id="169683d4-3db4-445f-9efc-21d99e22ae17"/>
