@@ -4,7 +4,7 @@
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="FormCommandBar" id="-1"/>
 	<Events>
-		<Event name="OnCreateAtServer">OnCreateAtServer</Event>
+		<Event name="OnOpen">OnOpen</Event>
 	</Events>
 	<ChildItems>
 		<InputField name="Code" id="1">
@@ -23,13 +23,30 @@
 			<DataPath>Object.Type</DataPath>
 			<ContextMenu name="TypeContextMenu" id="11"/>
 			<ExtendedTooltip name="TypeExtendedTooltip" id="12"/>
+			<Events>
+				<Event name="OnChange">TypeOnChange</Event>
+			</Events>
 		</InputField>
-		<InputField name="Weight" id="7">
-			<DataPath>Object.Weight</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<ContextMenu name="WeightContextMenu" id="8"/>
-			<ExtendedTooltip name="WeightExtendedTooltip" id="9"/>
-		</InputField>
+		<UsualGroup name="GroupWeightPromotional" id="13">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="GroupWeightPromotionalExtendedTooltip" id="14"/>
+			<ChildItems>
+				<InputField name="Weight" id="7">
+					<DataPath>Object.Weight</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="WeightContextMenu" id="8"/>
+					<ExtendedTooltip name="WeightExtendedTooltip" id="9"/>
+				</InputField>
+				<CheckBoxField name="Promotional" id="15">
+					<DataPath>Object.Promotional</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="PromotionalContextMenu" id="16"/>
+					<ExtendedTooltip name="PromotionalExtendedTooltip" id="17"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Object" id="1">

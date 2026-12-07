@@ -19,6 +19,3 @@ EndProcedure
 Procedure CopyAndPost(Command)
 	CopyAndPostAtServer();
 EndProcedure
-
-
-

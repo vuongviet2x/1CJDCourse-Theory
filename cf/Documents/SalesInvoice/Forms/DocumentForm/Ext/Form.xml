@@ -214,6 +214,7 @@
 							<v8:content>Products</v8:content>
 						</v8:item>
 					</Title>
+					<TitleDataPath>Object.Products.RowsCount</TitleDataPath>
 					<ExtendedTooltip name="PageProductsExtendedTooltip" id="83"/>
 					<ChildItems>
 						<Table name="Products" id="16">
@@ -314,6 +315,7 @@
 							<v8:content>Services</v8:content>
 						</v8:item>
 					</Title>
+					<TitleDataPath>Object.Services.RowsCount</TitleDataPath>
 					<ExtendedTooltip name="PageServicesExtendedTooltip" id="85"/>
 					<ChildItems>
 						<Table name="Services" id="86">

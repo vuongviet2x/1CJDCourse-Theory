@@ -1,7 +1,24 @@
 ﻿
-&AtServer
-Procedure OnCreateAtServer(Cancel, StandardProcessing)
-	
-	WeightInPounds = Object.Weight / 0.4535923745;
-	
+&AtClient
+Procedure OnOpen(Cancel)
+	ChangeVisibilityOfWeightPromotional();
 EndProcedure
+
+&AtClient
+Procedure TypeOnChange(Item)
+	ChangeVisibilityOfWeightPromotional();
+EndProcedure
+
+&AtClient
+Procedure ChangeVisibilityOfWeightPromotional()
+
+	If Object.Type = PredefinedValue("Enum.ProductTypes.Service") Then
+		Items.GroupWeightPromotional.Visible = False;
+	Else
+		Items.GroupWeightPromotional.Visible = True;
+	EndIf;	
+
+EndProcedure
+
+
+
