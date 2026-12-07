@@ -38,8 +38,11 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Report.SalesTemplate</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.Sales</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.GoodsMovement</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ecfdfadb-8b17-47ff-b7fc-00a5b896f560</xr:Item>
 			</Content>
 		</Properties>
-		<ChildObjects/>
+		<ChildObjects>
+			<Subsystem>Prices</Subsystem>
+		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

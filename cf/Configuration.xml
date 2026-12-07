@@ -291,6 +291,7 @@
 			<Catalog>StructuralUnits</Catalog>
 			<Catalog>Users</Catalog>
 			<Catalog>Warehouses</Catalog>
+			<Catalog>PriceTypes</Catalog>
 			<Document>PersonnelChange</Document>
 			<Document>PurchaseInvoice</Document>
 			<Document>ReturnOfGoodsFromCustomer</Document>
@@ -306,11 +307,13 @@
 			<Report>Sales</Report>
 			<Report>PlannedSalary</Report>
 			<Report>GoodsMovement</Report>
+			<DataProcessor>ImportPricesFromExcel</DataProcessor>
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
 			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
 			<InformationRegister>CompanyAccountingSettings</InformationRegister>
 			<InformationRegister>DocumentStates</InformationRegister>
 			<InformationRegister>Employees</InformationRegister>
+			<InformationRegister>ProductPrices</InformationRegister>
 			<AccumulationRegister>GoodsInWarehouses</AccumulationRegister>
 			<AccumulationRegister>Sales</AccumulationRegister>
 			<AccumulationRegister>BonusesFinesOfEmployees</AccumulationRegister>

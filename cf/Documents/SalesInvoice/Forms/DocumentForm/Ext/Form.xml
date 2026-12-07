@@ -35,15 +35,6 @@
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="GroupStateExtendedTooltip" id="123"/>
-			<ChildItems>
-				<InputField name="State" id="129">
-					<DataPath>Object.State</DataPath>
-					<AutoMaxWidth>false</AutoMaxWidth>
-					<MaxWidth>22</MaxWidth>
-					<ContextMenu name="StateContextMenu" id="130"/>
-					<ExtendedTooltip name="StateExtendedTooltip" id="131"/>
-				</InputField>
-			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="GroupHeader" id="46">
 			<Group>AlwaysHorizontal</Group>
@@ -57,6 +48,13 @@
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="GroupLeftExtendedTooltip" id="49"/>
 					<ChildItems>
+						<InputField name="State" id="129">
+							<DataPath>Object.State</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>22</MaxWidth>
+							<ContextMenu name="StateContextMenu" id="130"/>
+							<ExtendedTooltip name="StateExtendedTooltip" id="131"/>
+						</InputField>
 						<UsualGroup name="GroupNumberDate" id="44">
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
@@ -129,8 +127,18 @@
 							<ContextMenu name="ContractContextMenu" id="14"/>
 							<ExtendedTooltip name="ContractExtendedTooltip" id="15"/>
 						</InputField>
+						<InputField name="PriceType" id="172">
+							<DataPath>Object.PriceType</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>30</MaxWidth>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="PriceTypeContextMenu" id="173"/>
+							<ExtendedTooltip name="PriceTypeExtendedTooltip" id="174"/>
+						</InputField>
 						<InputField name="BankAccount" id="142">
 							<DataPath>Object.BankAccount</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>30</MaxWidth>
 							<ContextMenu name="BankAccountContextMenu" id="143"/>
 							<ExtendedTooltip name="BankAccountExtendedTooltip" id="144"/>
 						</InputField>
