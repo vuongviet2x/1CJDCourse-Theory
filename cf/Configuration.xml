@@ -250,11 +250,13 @@
 			<Subsystem>Purchases</Subsystem>
 			<Subsystem>Sales</Subsystem>
 			<Subsystem>Settings</Subsystem>
+			<Subsystem>Accounting</Subsystem>
 			<CommonPicture>HrmSubsystem</CommonPicture>
 			<CommonPicture>BankSubsystem</CommonPicture>
 			<CommonPicture>SalesSubsystem</CommonPicture>
 			<CommonPicture>SettingsSubsystem</CommonPicture>
 			<CommonPicture>PurchasesSubsystem</CommonPicture>
+			<CommonPicture>AccountingSubsystem</CommonPicture>
 			<Role>Administration</Role>
 			<Role>FullAccess</Role>
 			<Role>InteractiveOpenExtReportsAndDataProcessors</Role>
@@ -271,6 +273,7 @@
 			<FunctionalOption>CompanyPrefix</FunctionalOption>
 			<FunctionalOption>UseContracts</FunctionalOption>
 			<FunctionalOption>UseCounterparties</FunctionalOption>
+			<FunctionalOption>UseAccounting</FunctionalOption>
 			<FunctionalOptionsParameter>Company</FunctionalOptionsParameter>
 			<CommonCommand>CalculateCost</CommonCommand>
 			<CommonCommand>CalculateFinancialResult</CommonCommand>
@@ -278,6 +281,7 @@
 			<Constant>DefaultCompany</Constant>
 			<Constant>DefaultBankAccount</Constant>
 			<Constant>UseCharacteristics</Constant>
+			<Constant>UseAccounting</Constant>
 			<CommonForm>WelcomeForm</CommonForm>
 			<CommonForm>ApplicationSettings</CommonForm>
 			<Catalog>BankAccounts</Catalog>
@@ -301,6 +305,7 @@
 			<Document>ReturnOfGoodsFromCustomer</Document>
 			<Document>SalesInvoice</Document>
 			<Document>BonusesFinesOfEmployeesRegistration</Document>
+			<Document>GeneralJournalEntry</Document>
 			<DocumentJournal>PurchasesAndSales</DocumentJournal>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>
@@ -311,6 +316,8 @@
 			<Report>Sales</Report>
 			<Report>PlannedSalary</Report>
 			<Report>GoodsMovement</Report>
+			<Report>TrialBalance</Report>
+			<Report>GeneralJournal</Report>
 			<DataProcessor>ImportPricesFromExcel</DataProcessor>
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
 			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
@@ -322,6 +329,9 @@
 			<AccumulationRegister>Sales</AccumulationRegister>
 			<AccumulationRegister>BonusesFinesOfEmployees</AccumulationRegister>
 			<ChartOfCharacteristicTypes>AdditionalAttributesAndProperties</ChartOfCharacteristicTypes>
+			<ChartOfCharacteristicTypes>ExtraDimensionTypes</ChartOfCharacteristicTypes>
+			<ChartOfAccounts>ChartOfAccounts</ChartOfAccounts>
+			<AccountingRegister>GeneralJournal</AccountingRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

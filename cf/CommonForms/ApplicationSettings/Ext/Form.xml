@@ -51,6 +51,24 @@
 				</CheckBoxField>
 			</ChildItems>
 		</UsualGroup>
+		<UsualGroup name="GroupAccounting" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Accounting</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="GroupAccountingExtendedTooltip" id="15"/>
+			<ChildItems>
+				<CheckBoxField name="UseAccounting" id="16">
+					<DataPath>ConstantsSet.UseAccounting</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="UseAccountingContextMenu" id="17"/>
+					<ExtendedTooltip name="UseAccountingExtendedTooltip" id="18"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="ConstantsSet" id="1">

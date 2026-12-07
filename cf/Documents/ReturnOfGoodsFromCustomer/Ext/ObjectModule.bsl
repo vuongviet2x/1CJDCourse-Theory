@@ -32,6 +32,9 @@ Procedure Posting(Cancel, PostingMode)
 
 	RegisterRecords.GoodsInWarehouses.Write = True;
 	RegisterRecords.Sales.Write = True;
+	RegisterRecords.GeneralJournal.Write = True;
+	
+	ExtraDimensionTypes = ChartsOfCharacteristicTypes.ExtraDimensionTypes;
 	
 	For Each CurRowProducts In Products Do
 		Record = RegisterRecords.GoodsInWarehouses.Add();
@@ -47,6 +50,16 @@ Procedure Posting(Cancel, PostingMode)
 		Record.Product = CurRowProducts.Product;
 		Record.Customer = Customer;
 		Record.Amount = CurRowProducts.Amount;
+		
+		NewRecord = RegisterRecords.GeneralJournal.Add();
+		NewRecord.Period 	 = Date;
+		NewRecord.AccountDr  = ChartsOfAccounts.ChartOfAccounts.TradeReceivables;
+		NewRecord.AccountCr  = ChartsOfAccounts.ChartOfAccounts.Products;
+		NewRecord.Amount 	 = - CurRowProducts.Amount;
+		NewRecord.QuantityCr = - CurRowProducts.Quantity;
+		NewRecord.ExtDimensionsDr[ExtraDimensionTypes.Counterparty] = Customer;
+		NewRecord.ExtDimensionsCr[ExtraDimensionTypes.Product]   	= CurRowProducts.Product;
+		NewRecord.ExtDimensionsCr[ExtraDimensionTypes.Warehouse] 	= Warehouse;
 	EndDo;
 
 	For Each CurRowServices In Services Do
