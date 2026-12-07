@@ -275,13 +275,17 @@
 			<Catalog>Products</Catalog>
 			<Catalog>StructuralUnits</Catalog>
 			<Catalog>Users</Catalog>
+			<Catalog>Warehouses</Catalog>
 			<Document>PersonnelChange</Document>
 			<Document>PurchaseInvoice</Document>
 			<Document>SalesInvoice</Document>
+			<Document>ReturnOfGoodsFromCustomer</Document>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>
 			<Enum>ProductTypes</Enum>
 			<Enum>SalesInvoiceStates</Enum>
+			<AccumulationRegister>GoodsInWarehouses</AccumulationRegister>
+			<AccumulationRegister>Sales</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

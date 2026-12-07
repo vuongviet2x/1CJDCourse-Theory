@@ -26,6 +26,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Products</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.SalesSubsystem</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Contacts</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.GoodsInWarehouses</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.Sales</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ReturnOfGoodsFromCustomer</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

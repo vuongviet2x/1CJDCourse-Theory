@@ -52,6 +52,13 @@
 							<ContextMenu name="CompanyContextMenu" id="8"/>
 							<ExtendedTooltip name="CompanyExtendedTooltip" id="9"/>
 						</InputField>
+						<InputField name="Warehouse" id="125">
+							<DataPath>Object.Warehouse</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>32</MaxWidth>
+							<ContextMenu name="WarehouseContextMenu" id="126"/>
+							<ExtendedTooltip name="WarehouseExtendedTooltip" id="127"/>
+						</InputField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="GroupRight" id="50">
@@ -201,12 +208,6 @@
 								<Event name="OnChange">ProductsProductOnChange</Event>
 							</Events>
 						</InputField>
-						<InputField name="ProductsWieght" id="57">
-							<DataPath>Object.Products.Product.Weight</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<ContextMenu name="ProductsWieghtContextMenu" id="58"/>
-							<ExtendedTooltip name="ProductsWieghtExtendedTooltip" id="59"/>
-						</InputField>
 						<InputField name="ProductsQuantity" id="35">
 							<DataPath>Object.Products.Quantity</DataPath>
 							<EditMode>EnterOnInput</EditMode>
@@ -331,4 +332,13 @@
 			<ModifiesSavedData>true</ModifiesSavedData>
 		</Command>
 	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.GoodsInWarehouses.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
 </Form>
