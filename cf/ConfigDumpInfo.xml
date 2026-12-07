@@ -1,9 +1,16 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.19">
 	<ConfigVersions>
-		<Metadata name="Catalog.BankAccounts" id="614a59ee-0270-43a1-a292-063791f1a6f1" configVersion="aa78fe1c936aa34aa1e2d9243744eb5a00000000"/>
-		<Metadata name="Catalog.Banks" id="303696b6-df3b-4f2a-b7fd-cb99246a8e25" configVersion="ab256fbe2ecf2446805074d328fada2300000000"/>
-		<Metadata name="Catalog.Cities" id="85839743-9cfe-41af-8db8-0742881330b6" configVersion="3dd78cf3ed03e64286fe82859226095e00000000"/>
+		<Metadata name="Catalog.BankAccounts" id="614a59ee-0270-43a1-a292-063791f1a6f1" configVersion="602402660666bf42ad731fc092fc817300000000"/>
+		<Metadata name="Catalog.Banks" id="303696b6-df3b-4f2a-b7fd-cb99246a8e25" configVersion="56c3ab8a0909de4bbb85c02b57e525c200000000"/>
+		<Metadata name="Catalog.Carriers" id="c9d67c96-57a9-475f-9d54-dfbe62936347" configVersion="b3d8476bda085a479ee6796840afb62f00000000"/>
+		<Metadata name="Catalog.Carriers.Form.ItemForm" id="918e034f-d2ce-46f3-841f-1bb77d3acca4" configVersion="2be7f9786944cc43a51d4daaf8e0fd3a00000000"/>
+		<Metadata name="Catalog.Carriers.Form.ItemForm.Form" id="918e034f-d2ce-46f3-841f-1bb77d3acca4.0" configVersion="14e5644dffde524c9832bcc9e2c23b2100000000"/>
+		<Metadata name="Catalog.Carriers.ObjectModule" id="c9d67c96-57a9-475f-9d54-dfbe62936347.0" configVersion="0791dc533cb0b1449eb654f52e86dddc00000000"/>
+		<Metadata name="Catalog.Carriers.Predefined" id="c9d67c96-57a9-475f-9d54-dfbe62936347.1c" configVersion="10e648af78d1074aaddc12f39463245b00000000"/>
+		<Metadata name="Catalog.Cities" id="85839743-9cfe-41af-8db8-0742881330b6" configVersion="4f84e2d3df51f54f957af53e3a91509000000000"/>
+		<Metadata name="Catalog.Cities.ObjectModule" id="85839743-9cfe-41af-8db8-0742881330b6.0" configVersion="aeffa1f721484543ac109940bc239a1800000000"/>
+		<Metadata name="Catalog.Cities.Predefined" id="85839743-9cfe-41af-8db8-0742881330b6.1c" configVersion="f3c1d526d14b8547b385f01b27d262dc00000000"/>
 		<Metadata name="Catalog.Companies" id="1b40cec3-79d7-44c8-9a84-ba13e3f56e98" configVersion="88267b7138f373448db71d7969044c5600000000"/>
 		<Metadata name="Catalog.Employees" id="4d4a41f0-e239-4419-851a-87710166a5cc" configVersion="0ea55ceae1f0304b97bce812ef93b09e00000000">
 			<Metadata name="Catalog.Employees.TabularSection.Children.Attribute.Gender" id="15795ec6-1d51-4539-a5f8-6a825d0d77a6"/>
@@ -16,19 +23,22 @@
 		</Metadata>
 		<Metadata name="Catalog.Employees.ManagerModule" id="4d4a41f0-e239-4419-851a-87710166a5cc.3" configVersion="6a4300c9995b2e4dbbbade102b2cb96f00000000"/>
 		<Metadata name="Catalog.Positions" id="1d79da37-68d7-47c1-ae6c-5888bd6226f1" configVersion="af1a3e2cffc403458afdf8476bce85ee00000000"/>
-		<Metadata name="Configuration.Configuration" id="e6c5ce7d-090f-4f3f-bd27-655f4468e81d" configVersion="8afb1619d176ee42916a45db90b02b7300000000"/>
-		<Metadata name="Document.PersonnelChange" id="8d14239f-8cbc-4a9e-8899-54988f943b5c" configVersion="8e73b788fe25eb4591cc5cfb3864daf000000000">
+		<Metadata name="Catalog.StructuralUnits" id="23d04803-3ff8-48d8-8e85-e4796b47a8b7" configVersion="2e3bb9c4db09554fab9cdd2e026e8f2100000000"/>
+		<Metadata name="Catalog.StructuralUnits.ObjectModule" id="23d04803-3ff8-48d8-8e85-e4796b47a8b7.0" configVersion="55dbf521720d284e9f0d65a2decafc8d00000000"/>
+		<Metadata name="Configuration.Configuration" id="e6c5ce7d-090f-4f3f-bd27-655f4468e81d" configVersion="7d2411e555f2524b8aa3ce95d69d9fb200000000"/>
+		<Metadata name="Document.PersonnelChange" id="8d14239f-8cbc-4a9e-8899-54988f943b5c" configVersion="e130069f1783604ca96d6a370024aefd00000000">
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.Employee" id="0c624170-6b94-4349-90b6-c29b4174c7f8"/>
 			<Metadata name="Document.PersonnelChange.Attribute.Company" id="52145173-c1cd-4ce9-98ea-ab68581ddfc0"/>
 			<Metadata name="Document.PersonnelChange.Attribute.OperationKind" id="8be02dbf-4095-4719-901d-cf3d66be56de"/>
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.StartDate" id="ba23845a-f549-4014-a048-2a27eb53052b"/>
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes" id="c8bcb107-3285-431b-a882-3cb70b5a04f8"/>
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.Position" id="f93076af-f5d2-4f4a-bec1-c020b10bfdff"/>
+			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.StructuralUnit" id="fe55d504-cd9a-4f6e-8e26-60f8d9a5d91d"/>
 		</Metadata>
-		<Metadata name="Document.PersonnelChange.Form.DocumentForm" id="0af83aa2-c7de-4450-8242-3768031a2dd7" configVersion="94b4d5b05b5b33458c93995704dcd2c300000000"/>
-		<Metadata name="Document.PersonnelChange.Form.DocumentForm.Form" id="0af83aa2-c7de-4450-8242-3768031a2dd7.0" configVersion="1a5399944b68a74292c77b50238d98fa00000000"/>
+		<Metadata name="Document.PersonnelChange.Form.DocumentForm" id="0af83aa2-c7de-4450-8242-3768031a2dd7" configVersion="78b7d4d9dca193478aa2aaa9d13cf42a00000000"/>
+		<Metadata name="Document.PersonnelChange.Form.DocumentForm.Form" id="0af83aa2-c7de-4450-8242-3768031a2dd7.0" configVersion="494115a762128b47bf44988c4065abd600000000"/>
 		<Metadata name="Document.PersonnelChange.Help" id="8d14239f-8cbc-4a9e-8899-54988f943b5c.1" configVersion="bac64d8cc2bce046ad563f6d2f61bbf200000000"/>
-		<Metadata name="Document.PersonnelChange.ObjectModule" id="8d14239f-8cbc-4a9e-8899-54988f943b5c.0" configVersion="6a9ce7b9f61d6849bfd96526be19bf5000000000"/>
+		<Metadata name="Document.PersonnelChange.ObjectModule" id="8d14239f-8cbc-4a9e-8899-54988f943b5c.0" configVersion="8a0744592bca2341ba000b20f7ea0aea00000000"/>
 		<Metadata name="Enum.Gender" id="b1a8fd37-924f-492a-843e-cd2460baee7c" configVersion="c048a23401744c4fb4d4a04fc5c1af8f00000000">
 			<Metadata name="Enum.Gender.EnumValue.Female" id="169683d4-3db4-445f-9efc-21d99e22ae17"/>
 			<Metadata name="Enum.Gender.EnumValue.Male" id="31803a54-74be-4594-8197-641d7e06d888"/>
@@ -39,7 +49,9 @@
 			<Metadata name="Enum.OperationKindsPersonnelChange.EnumValue.PositionChanging" id="d563e31b-f5d4-4740-a6f1-053801ee5df5"/>
 		</Metadata>
 		<Metadata name="Language.English" id="5cf006a6-4d43-4fd3-8835-c54cf4a0eda0" configVersion="422572650167e44a9185247cf763a2ef00000000"/>
-		<Metadata name="Subsystem.Bank" id="fdf54e99-6a6d-451b-bbf9-62bfcd43954a" configVersion="b1bd805a5a11e441890f68ea4e56cdae00000000"/>
-		<Metadata name="Subsystem.HRM" id="22c0b316-8e5f-4b1f-9d1c-2e096de62488" configVersion="ce6f398a2bb4d348b94fd66c2a67305d00000000"/>
+		<Metadata name="Subsystem.Bank" id="fdf54e99-6a6d-451b-bbf9-62bfcd43954a" configVersion="9583ea629320584492af02aeb970e70a00000000"/>
+		<Metadata name="Subsystem.Bank.CommandInterface" id="fdf54e99-6a6d-451b-bbf9-62bfcd43954a.1" configVersion="5ca5171975e19747a608db56619d11d200000000"/>
+		<Metadata name="Subsystem.HRM" id="22c0b316-8e5f-4b1f-9d1c-2e096de62488" configVersion="f37ee90cfc7f95448bf139dd98971e2700000000"/>
+		<Metadata name="Subsystem.Sales" id="58bbbf89-acb2-45b2-b2f4-2f52a79005d4" configVersion="5dd77a627086d444908304e75d6c131200000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

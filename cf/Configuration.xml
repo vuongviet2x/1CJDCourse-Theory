@@ -247,12 +247,15 @@
 			<Language>English</Language>
 			<Subsystem>HRM</Subsystem>
 			<Subsystem>Bank</Subsystem>
+			<Subsystem>Sales</Subsystem>
 			<Catalog>BankAccounts</Catalog>
 			<Catalog>Banks</Catalog>
 			<Catalog>Cities</Catalog>
 			<Catalog>Employees</Catalog>
 			<Catalog>Companies</Catalog>
 			<Catalog>Positions</Catalog>
+			<Catalog>StructuralUnits</Catalog>
+			<Catalog>Carriers</Catalog>
 			<Document>PersonnelChange</Document>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>

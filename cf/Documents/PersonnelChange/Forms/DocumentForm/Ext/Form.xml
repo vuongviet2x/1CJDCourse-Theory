@@ -4,6 +4,10 @@
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="FormCommandBar" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">AfterWriteAtServer</Event>
+		<Event name="BeforeWriteAtServer">BeforeWriteAtServer</Event>
+	</Events>
 	<ChildItems>
 		<UsualGroup name="Header" id="1">
 			<Title>
@@ -122,6 +126,18 @@
 					<EditMode>EnterOnInput</EditMode>
 					<ContextMenu name="ChangesPositionContextMenu" id="39"/>
 					<ExtendedTooltip name="ChangesPositionExtendedTooltip" id="40"/>
+				</InputField>
+				<InputField name="ChangesStructuralUnit" id="44">
+					<DataPath>Object.Changes.StructuralUnit</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Department</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ChangesStructuralUnitContextMenu" id="45"/>
+					<ExtendedTooltip name="ChangesStructuralUnitExtendedTooltip" id="46"/>
 				</InputField>
 				<InputField name="ChangesStartDate" id="41">
 					<DataPath>Object.Changes.StartDate</DataPath>
