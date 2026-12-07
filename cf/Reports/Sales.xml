@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
-	<Report uuid="f26fbeb9-11b6-427d-8479-91e754bdd932">
+	<Report uuid="6939d7c7-da90-431d-b93f-3418c05777e6">
 		<InternalInfo>
 			<xr:GeneratedType name="ReportObject.Sales" category="Object">
-				<xr:TypeId>6289796d-c536-4fad-a85a-2de266576710</xr:TypeId>
-				<xr:ValueId>569a81ec-147d-47f6-8aa1-8c124f87873e</xr:ValueId>
+				<xr:TypeId>384ee514-9865-4fbd-ba5c-29e088ff21f3</xr:TypeId>
+				<xr:ValueId>16f3884a-8882-4368-b8d3-8c9d6773a1b6</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="ReportManager.Sales" category="Manager">
-				<xr:TypeId>b6a5f04a-0c0c-4b07-8e2e-e8ab79e7b967</xr:TypeId>
-				<xr:ValueId>b384374d-c810-4781-9e56-cbc5ac5f3757</xr:ValueId>
+				<xr:TypeId>8ca08e16-e5a4-41cf-9015-f8e3a293b875</xr:TypeId>
+				<xr:ValueId>716545c0-ba72-46c1-a658-5de38fad9e06</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
@@ -21,9 +21,9 @@
 			</Synonym>
 			<Comment/>
 			<UseStandardCommands>true</UseStandardCommands>
-			<DefaultForm>Report.Sales.Form.ReportForm</DefaultForm>
+			<DefaultForm/>
 			<AuxiliaryForm/>
-			<MainDataCompositionSchema/>
+			<MainDataCompositionSchema>Report.Sales.Template.MainDataCompositionSchema</MainDataCompositionSchema>
 			<DefaultSettingsForm/>
 			<AuxiliarySettingsForm/>
 			<DefaultVariantForm/>
@@ -34,9 +34,7 @@
 			<Explanation/>
 		</Properties>
 		<ChildObjects>
-			<Form>ReportForm</Form>
-			<Form>ReportForm1</Form>
-			<Template>Sales</Template>
+			<Template>MainDataCompositionSchema</Template>
 		</ChildObjects>
 	</Report>
 </MetaDataObject>

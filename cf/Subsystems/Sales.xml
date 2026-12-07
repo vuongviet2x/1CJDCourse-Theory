@@ -35,7 +35,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">CommandGroup.SalesCalculations</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.CalculateCost</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.CalculateFinancialResult</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.SalesTemplate</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.Sales</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.GoodsMovement</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

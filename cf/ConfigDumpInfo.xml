@@ -1,6 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.19">
 	<ConfigVersions>
+		<Metadata name="AccumulationRegister.BonusesFinesOfEmployees" id="d7c321d1-f8a8-4694-8b81-2ab219e59301" configVersion="b44c9fc6b1e95c41b877823b8bf712ec00000000">
+			<Metadata name="AccumulationRegister.BonusesFinesOfEmployees.Dimension.Employee" id="08829e5c-76fe-4da4-850d-ea9d807d60df"/>
+			<Metadata name="AccumulationRegister.BonusesFinesOfEmployees.Resource.Fine" id="2c2cbdb1-fb66-441a-897c-2a7a334b656b"/>
+			<Metadata name="AccumulationRegister.BonusesFinesOfEmployees.Dimension.Company" id="992a90d3-e6ea-46ab-81d6-f944ff8e4504"/>
+			<Metadata name="AccumulationRegister.BonusesFinesOfEmployees.Resource.Bonus" id="9d3b7033-c1ea-49eb-833f-e8b6423f6d10"/>
+		</Metadata>
 		<Metadata name="AccumulationRegister.GoodsInWarehouses" id="65358a6b-d9af-4c49-bf2b-fbcd9ff0bec8" configVersion="f77fbf0e18c0824c835ca79492cd82c800000000">
 			<Metadata name="AccumulationRegister.GoodsInWarehouses.Dimension.Product" id="25eadd78-6617-418c-983e-e2f9233ba219"/>
 			<Metadata name="AccumulationRegister.GoodsInWarehouses.Dimension.Warehouse" id="b3230353-adfa-43e5-abf1-1ec3df8dcdbc"/>
@@ -102,8 +108,8 @@
 		<Metadata name="CommonModule.CommonServerPrivileged.Module" id="9a35c3dd-4e68-48af-8850-5752553c2244.0" configVersion="449dd6b81c1df1488ac62870f1617a0700000000"/>
 		<Metadata name="CommonModule.DocumentsCommonFilling" id="e97e4e79-3605-41ec-8264-9e46bc06490f" configVersion="1d7617a8316f5d4a89514e20b17dc18f00000000"/>
 		<Metadata name="CommonModule.DocumentsCommonFilling.Module" id="e97e4e79-3605-41ec-8264-9e46bc06490f.0" configVersion="c9f31200cb832344b60262dd3aa02a7f00000000"/>
-		<Metadata name="CommonModule.Sales" id="ab1a005a-13e9-4fb3-9508-2000c0860f24" configVersion="b694121822bbc3468f530fee9a15885d00000000"/>
-		<Metadata name="CommonModule.Sales.Module" id="ab1a005a-13e9-4fb3-9508-2000c0860f24.0" configVersion="439f1da101cd81408663bb37bf21d8cb00000000"/>
+		<Metadata name="CommonModule.Sales" id="ab1a005a-13e9-4fb3-9508-2000c0860f24" configVersion="cd0bd3a0946bc643bd780f021c37cea400000000"/>
+		<Metadata name="CommonModule.Sales.Module" id="ab1a005a-13e9-4fb3-9508-2000c0860f24.0" configVersion="4539a011975d7545a82568d0be2506cf00000000"/>
 		<Metadata name="CommonPicture.BankSubsystem" id="32ee6cdc-7c11-4e7f-b019-9cfb7f878e1e" configVersion="9a108d2dee6f7b44b5f0c0a37c0f51b700000000"/>
 		<Metadata name="CommonPicture.BankSubsystem.Picture" id="32ee6cdc-7c11-4e7f-b019-9cfb7f878e1e.0" configVersion="d0ba91ca7f3f604981a42c8ea214a39d00000000"/>
 		<Metadata name="CommonPicture.HrmSubsystem" id="ac9f5c0e-2bcc-425f-94ad-7ffd8cff2bdc" configVersion="361986cb1f29e44aad1d458dec64d4b000000000"/>
@@ -114,7 +120,7 @@
 		<Metadata name="CommonPicture.SalesSubsystem.Picture" id="e443ab48-f42e-49a8-bf17-1be4f4c5737e.0" configVersion="3805e59f13f5cb40b8777c0703bbf2b900000000"/>
 		<Metadata name="CommonPicture.SettingsSubsystem" id="b11d8ec4-47dd-4d18-9a00-a523877691c8" configVersion="f6d5675aaa80ba48adb6df500c5ab01700000000"/>
 		<Metadata name="CommonPicture.SettingsSubsystem.Picture" id="b11d8ec4-47dd-4d18-9a00-a523877691c8.0" configVersion="5396e3a64ce74440a2aca28dbc43f3ee00000000"/>
-		<Metadata name="Configuration.Configuration" id="e6c5ce7d-090f-4f3f-bd27-655f4468e81d" configVersion="539dce92591612449c826a9f5794b5f700000000"/>
+		<Metadata name="Configuration.Configuration" id="e6c5ce7d-090f-4f3f-bd27-655f4468e81d" configVersion="c2e9cb5778ae7e4c932146980945c8df00000000"/>
 		<Metadata name="Configuration.Configuration.CommandInterface" id="24f47be1-af23-4412-999c-17a2231e59f0.a" configVersion="ba33e9b7927afb43ae91e08e06b5182a00000000"/>
 		<Metadata name="Configuration.Configuration.HomePageWorkArea" id="24f47be1-af23-4412-999c-17a2231e59f0.8" configVersion="e6e9e0dc23c8af49b1ce28c7182ced4500000000"/>
 		<Metadata name="Configuration.Configuration.MainSectionCommandInterface" id="24f47be1-af23-4412-999c-17a2231e59f0.9" configVersion="a848a399ab78194287a308c2f6f296ca00000000"/>
@@ -123,6 +129,14 @@
 		<Metadata name="Constant.DefaultBankAccount" id="79404223-cadc-4290-91c4-9f5d3b0e80ce" configVersion="1ffa821953228e4cad40da2fea69bd9f00000000"/>
 		<Metadata name="Constant.DefaultCompany" id="6d7aa48b-331e-44ea-975c-87b743caf8da" configVersion="e01ef6eebc5e9b46a726b33fed0000cf00000000"/>
 		<Metadata name="Constant.UseCharacteristics" id="0385a80b-4f16-43f1-b428-e8089912b062" configVersion="c809f12a97409a4297f9bc8572014ccb00000000"/>
+		<Metadata name="Document.BonusesFinesOfEmployeesRegistration" id="858da09c-3457-4df9-b460-4c9679e04301" configVersion="861af6bcebe20e4fb3f97724e6642fac00000000">
+			<Metadata name="Document.BonusesFinesOfEmployeesRegistration.TabularSection.BonusesFines" id="15d59de8-419a-41fa-b56a-3a0f27065b8a"/>
+			<Metadata name="Document.BonusesFinesOfEmployeesRegistration.TabularSection.BonusesFines.Attribute.Fine" id="2c9bf60b-1028-40e1-a758-32a235ffc08b"/>
+			<Metadata name="Document.BonusesFinesOfEmployeesRegistration.TabularSection.BonusesFines.Attribute.Bonus" id="4a74ed75-ce9a-4c67-856e-a23f87df4f90"/>
+			<Metadata name="Document.BonusesFinesOfEmployeesRegistration.TabularSection.BonusesFines.Attribute.Employee" id="9332bed5-b0eb-47c5-be22-248cff134fed"/>
+			<Metadata name="Document.BonusesFinesOfEmployeesRegistration.Attribute.Company" id="afc438e8-d9b7-44aa-996c-990f43866ceb"/>
+		</Metadata>
+		<Metadata name="Document.BonusesFinesOfEmployeesRegistration.ObjectModule" id="858da09c-3457-4df9-b460-4c9679e04301.0" configVersion="1c0026a7bd79394b8849681ae418940700000000"/>
 		<Metadata name="Document.PersonnelChange" id="8d14239f-8cbc-4a9e-8899-54988f943b5c" configVersion="151e7cfa1e64324c8cd9baf81219383500000000">
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.Employee" id="0c624170-6b94-4349-90b6-c29b4174c7f8"/>
 			<Metadata name="Document.PersonnelChange.Attribute.Company" id="52145173-c1cd-4ce9-98ea-ab68581ddfc0"/>
@@ -132,8 +146,8 @@
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.Position" id="f93076af-f5d2-4f4a-bec1-c020b10bfdff"/>
 			<Metadata name="Document.PersonnelChange.TabularSection.Changes.Attribute.StructuralUnit" id="fe55d504-cd9a-4f6e-8e26-60f8d9a5d91d"/>
 		</Metadata>
-		<Metadata name="Document.PersonnelChange.Form.DocumentForm" id="0af83aa2-c7de-4450-8242-3768031a2dd7" configVersion="979fb46d3a174449b7fa5f5c9b0c4fc300000000"/>
-		<Metadata name="Document.PersonnelChange.Form.DocumentForm.Form" id="0af83aa2-c7de-4450-8242-3768031a2dd7.0" configVersion="074dc28b06e32c4dba10094f1e951ad800000000"/>
+		<Metadata name="Document.PersonnelChange.Form.DocumentForm" id="0af83aa2-c7de-4450-8242-3768031a2dd7" configVersion="4eae2033cdb45144a4adc30a8b22df6700000000"/>
+		<Metadata name="Document.PersonnelChange.Form.DocumentForm.Form" id="0af83aa2-c7de-4450-8242-3768031a2dd7.0" configVersion="0bfdf71473e7b045a0228c643daa3c1c00000000"/>
 		<Metadata name="Document.PersonnelChange.Help" id="8d14239f-8cbc-4a9e-8899-54988f943b5c.1" configVersion="bac64d8cc2bce046ad563f6d2f61bbf200000000"/>
 		<Metadata name="Document.PersonnelChange.ObjectModule" id="8d14239f-8cbc-4a9e-8899-54988f943b5c.0" configVersion="f73a9811c1e7ff47b5525a2ffe47ed5300000000"/>
 		<Metadata name="Document.PurchaseInvoice" id="5053c65c-b710-4db4-a136-28319cece085" configVersion="6cad3146f3d4cf4d9f64b521efc2de7800000000">
@@ -202,8 +216,8 @@
 		</Metadata>
 		<Metadata name="Document.SalesInvoice.Command.CreateFromProducts.CommandModule" id="763d7fff-81e1-41ac-9719-0ae2061f7215.2" configVersion="7ce8471c877a1648860522ddf56f8d0a00000000"/>
 		<Metadata name="Document.SalesInvoice.Command.SalesInvoice.CommandModule" id="c258f912-dc0b-49da-839a-300fcefc6828.2" configVersion="cbb1d9fcc36d144887940ba9dbb85cd700000000"/>
-		<Metadata name="Document.SalesInvoice.Form.DocumentForm" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7" configVersion="984285007689d8449daeb682c348767000000000"/>
-		<Metadata name="Document.SalesInvoice.Form.DocumentForm.Form" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7.0" configVersion="718599cfcd158e4ebee379e2979018e700000000"/>
+		<Metadata name="Document.SalesInvoice.Form.DocumentForm" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7" configVersion="d02f275932272245a1ddc1412edd0fd200000000"/>
+		<Metadata name="Document.SalesInvoice.Form.DocumentForm.Form" id="770f475b-e5ac-48fb-9711-e1ecccc43cb7.0" configVersion="b94497a724b40e4f967d9acce847b52200000000"/>
 		<Metadata name="Document.SalesInvoice.Form.ListForm" id="124b55f9-e8cd-4a59-9382-ee49f2d17c3b" configVersion="5213a2c179cd8c4fa9a68d6c400b916a00000000"/>
 		<Metadata name="Document.SalesInvoice.Form.ListForm.Form" id="124b55f9-e8cd-4a59-9382-ee49f2d17c3b.0" configVersion="52ff372aadab854ab6514165537e7e7200000000"/>
 		<Metadata name="Document.SalesInvoice.ManagerModule" id="1f054a81-c1fa-44fc-8112-80ef4c2ccb23.2" configVersion="0c5ff441cc829c469e98c6fa908e9c0c00000000"/>
@@ -277,20 +291,30 @@
 		<Metadata name="InformationRegister.ObjectsCharacteristicValues.Form.RecordForm" id="5d276dfa-2ec5-45c2-a44a-27189f7cf16d" configVersion="1bee2643e1fce44eb3d8d2eb9f1ef23100000000"/>
 		<Metadata name="InformationRegister.ObjectsCharacteristicValues.Form.RecordForm.Form" id="5d276dfa-2ec5-45c2-a44a-27189f7cf16d.0" configVersion="54753ca67a53dc479af4d33e183d4db000000000"/>
 		<Metadata name="Language.English" id="5cf006a6-4d43-4fd3-8835-c54cf4a0eda0" configVersion="422572650167e44a9185247cf763a2ef00000000"/>
-		<Metadata name="Report.Sales" id="f26fbeb9-11b6-427d-8479-91e754bdd932" configVersion="53fea922d0c1ce41b28b872745759ad600000000"/>
-		<Metadata name="Report.Sales.Form.ReportForm" id="b664407e-466d-4a60-90be-45e430a43082" configVersion="11f5c8f25ce3ef418e269302525e4ab800000000"/>
-		<Metadata name="Report.Sales.Form.ReportForm.Form" id="b664407e-466d-4a60-90be-45e430a43082.0" configVersion="b3d861bc09b77d47a92ee6cdc6dc9bc100000000"/>
-		<Metadata name="Report.Sales.Form.ReportForm1" id="c5313b33-72a5-4dfc-982e-d149d34c54eb" configVersion="51933829cf3f1f478f1b21d33adec88d00000000"/>
-		<Metadata name="Report.Sales.Form.ReportForm1.Form" id="c5313b33-72a5-4dfc-982e-d149d34c54eb.0" configVersion="30a7ca861063344bbc8f249b2c9e0a8600000000"/>
-		<Metadata name="Report.Sales.ManagerModule" id="f26fbeb9-11b6-427d-8479-91e754bdd932.2" configVersion="4c65403f203ae5448156c26c5ff09af700000000"/>
-		<Metadata name="Report.Sales.Template.Sales" id="667a24c7-b065-4975-aea1-ee77622e987c" configVersion="7ae8837871664643a0f0b1052fbf248d00000000"/>
-		<Metadata name="Report.Sales.Template.Sales.Template" id="667a24c7-b065-4975-aea1-ee77622e987c.0" configVersion="aab7b9af0b3d2f409b1798c9c0f1d17300000000"/>
+		<Metadata name="Report.GoodsMovement" id="7a7c908a-f0c2-4c63-8e72-11c43cdd3d7b" configVersion="049d4762ad6e6c4e8fbc902c913d6c5600000000"/>
+		<Metadata name="Report.GoodsMovement.Template.MainDataCompositionSchema" id="a3e22173-9034-4ce7-86a9-cbafa1d60ef6" configVersion="660419eb61a0044a8621f82538d5ab4800000000"/>
+		<Metadata name="Report.GoodsMovement.Template.MainDataCompositionSchema.Template" id="a3e22173-9034-4ce7-86a9-cbafa1d60ef6.0" configVersion="6f8c967517ea5c4eacd4db1f8e7df0f500000000"/>
+		<Metadata name="Report.PlannedSalary" id="2ff4661a-5e9d-4202-962a-42609404cc70" configVersion="d63726631d180e439ef2b767c91fed2100000000"/>
+		<Metadata name="Report.PlannedSalary.ObjectModule" id="2ff4661a-5e9d-4202-962a-42609404cc70.0" configVersion="410d91ec48c4db4da0598aa91d3cc14e00000000"/>
+		<Metadata name="Report.PlannedSalary.Template.MainDataCompositionSchema" id="cfc8e845-ff2a-447e-8d64-e600ddce33df" configVersion="8da933a707be4c4e94a30da64c53b31600000000"/>
+		<Metadata name="Report.PlannedSalary.Template.MainDataCompositionSchema.Template" id="cfc8e845-ff2a-447e-8d64-e600ddce33df.0" configVersion="22f19448e5fca64fa1b695e1f39bf7fb00000000"/>
+		<Metadata name="Report.Sales" id="6939d7c7-da90-431d-b93f-3418c05777e6" configVersion="7c74a2be314fa04088241b115d32257b00000000"/>
+		<Metadata name="Report.Sales.ObjectModule" id="6939d7c7-da90-431d-b93f-3418c05777e6.0" configVersion="f41e471452982843bbb63410ebab176900000000"/>
+		<Metadata name="Report.Sales.Template.MainDataCompositionSchema" id="26cedc7a-ed08-443e-abaa-2ea99dadc82a" configVersion="181a0cf045a7c94ca9350d50a3b096e600000000"/>
+		<Metadata name="Report.Sales.Template.MainDataCompositionSchema.Template" id="26cedc7a-ed08-443e-abaa-2ea99dadc82a.0" configVersion="57e97d486b7a5649bedc24835159aca000000000"/>
+		<Metadata name="Report.SalesTemplate" id="f26fbeb9-11b6-427d-8479-91e754bdd932" configVersion="dbe505e97a87a045a7dd047a1a42d15100000000"/>
+		<Metadata name="Report.SalesTemplate.Form.ReportForm" id="b664407e-466d-4a60-90be-45e430a43082" configVersion="90be94364d6d4e4698b04284c91c833600000000"/>
+		<Metadata name="Report.SalesTemplate.Form.ReportForm.Form" id="b664407e-466d-4a60-90be-45e430a43082.0" configVersion="ce9f6cecfc4b1b4687f8b66b3006094300000000"/>
+		<Metadata name="Report.SalesTemplate.ManagerModule" id="f26fbeb9-11b6-427d-8479-91e754bdd932.2" configVersion="4c65403f203ae5448156c26c5ff09af700000000"/>
+		<Metadata name="Report.SalesTemplate.Template.Sales" id="667a24c7-b065-4975-aea1-ee77622e987c" configVersion="7ae8837871664643a0f0b1052fbf248d00000000"/>
+		<Metadata name="Report.SalesTemplate.Template.Sales.Template" id="667a24c7-b065-4975-aea1-ee77622e987c.0" configVersion="aab7b9af0b3d2f409b1798c9c0f1d17300000000"/>
 		<Metadata name="Subsystem.Bank" id="fdf54e99-6a6d-451b-bbf9-62bfcd43954a" configVersion="59fe530705e6c046ba17982d858ec53f00000000"/>
 		<Metadata name="Subsystem.Bank.CommandInterface" id="fdf54e99-6a6d-451b-bbf9-62bfcd43954a.1" configVersion="5ca5171975e19747a608db56619d11d200000000"/>
-		<Metadata name="Subsystem.HRM" id="22c0b316-8e5f-4b1f-9d1c-2e096de62488" configVersion="09c578b9884ea94fb4c87a4dabd8e07b00000000"/>
+		<Metadata name="Subsystem.HRM" id="22c0b316-8e5f-4b1f-9d1c-2e096de62488" configVersion="52363cee2d65314faae7ecf48fcb1b3300000000"/>
 		<Metadata name="Subsystem.HRM.Subsystem.Company" id="00743332-4085-4792-b207-551a81917b11" configVersion="d477e0d521a1d94cb12bd053c2ddd86c00000000"/>
+		<Metadata name="Subsystem.HRM.Subsystem.Payroll" id="b86daa5d-17ad-42a9-8ec2-9263a9fd8ba2" configVersion="a4604d7c1d5f5340adbfd136b6eda18a00000000"/>
 		<Metadata name="Subsystem.Purchases" id="ae089658-3463-4c0e-b84e-539c557e70e0" configVersion="864559d580603541985c0b9a5357d15000000000"/>
-		<Metadata name="Subsystem.Sales" id="58bbbf89-acb2-45b2-b2f4-2f52a79005d4" configVersion="fdba7a1d85c7cf44a93ecfce6901676500000000"/>
+		<Metadata name="Subsystem.Sales" id="58bbbf89-acb2-45b2-b2f4-2f52a79005d4" configVersion="cdf00674eda6ae40b86d5aa476e5922800000000"/>
 		<Metadata name="Subsystem.Sales.CommandInterface" id="58bbbf89-acb2-45b2-b2f4-2f52a79005d4.1" configVersion="15cd93a8e0cf06478e03180b47fcc41c00000000"/>
 		<Metadata name="Subsystem.Settings" id="5f769756-5def-4c5b-81c4-3778b3f26bd6" configVersion="e42a7fe97e86b245bd2a84da6f34728b00000000"/>
 		<Metadata name="Subsystem.Settings.Subsystem.AdditionalAttributesAndProperties" id="cf49fa0e-6bbf-461a-a9b7-562e465743e5" configVersion="da131a02d0620545a46db00b37c521d400000000"/>

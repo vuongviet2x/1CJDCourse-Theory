@@ -4,7 +4,7 @@ Procedure GenerateAtServer()
 	
 	Result.Clear();
 	
-	Template = Reports.Sales.GetTemplate("Sales"); 
+	Template = Reports.SalesTemplate.GetTemplate("Sales"); 
 	
 	AreaTitle 			= Template.GetArea("Title");
 	AreaHeaderProducts 	= Template.GetArea("HeaderProducts");

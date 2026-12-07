@@ -27,10 +27,12 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Cities</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.Gender</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.HrmSubsystem</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">a4ce7a49-c48b-420b-a93d-092d27fe25b1</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>
 			<Subsystem>Company</Subsystem>
+			<Subsystem>Payroll</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

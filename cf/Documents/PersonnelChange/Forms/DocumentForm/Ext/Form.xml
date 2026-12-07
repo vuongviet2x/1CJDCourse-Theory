@@ -152,10 +152,8 @@
 				<InputField name="ChangesPosition" id="38">
 					<DataPath>Object.Changes.Position</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<DropListButton>true</DropListButton>
-					<ChoiceButton>false</ChoiceButton>
-					<ListChoiceMode>true</ListChoiceMode>
 					<QuickChoice>true</QuickChoice>
+					<ChooseType>false</ChooseType>
 					<ContextMenu name="ChangesPositionContextMenu" id="39"/>
 					<ExtendedTooltip name="ChangesPositionExtendedTooltip" id="40"/>
 				</InputField>

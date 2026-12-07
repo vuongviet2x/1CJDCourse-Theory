@@ -295,13 +295,17 @@
 			<Document>PurchaseInvoice</Document>
 			<Document>ReturnOfGoodsFromCustomer</Document>
 			<Document>SalesInvoice</Document>
+			<Document>BonusesFinesOfEmployeesRegistration</Document>
 			<DocumentJournal>PurchasesAndSales</DocumentJournal>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>
 			<Enum>ProductTypes</Enum>
 			<Enum>SalesInvoiceStates</Enum>
 			<Enum>CharacteristicsObjectTypes</Enum>
+			<Report>SalesTemplate</Report>
 			<Report>Sales</Report>
+			<Report>PlannedSalary</Report>
+			<Report>GoodsMovement</Report>
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
 			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
 			<InformationRegister>CompanyAccountingSettings</InformationRegister>
@@ -309,6 +313,7 @@
 			<InformationRegister>Employees</InformationRegister>
 			<AccumulationRegister>GoodsInWarehouses</AccumulationRegister>
 			<AccumulationRegister>Sales</AccumulationRegister>
+			<AccumulationRegister>BonusesFinesOfEmployees</AccumulationRegister>
 			<ChartOfCharacteristicTypes>AdditionalAttributesAndProperties</ChartOfCharacteristicTypes>
 		</ChildObjects>
 	</Configuration>

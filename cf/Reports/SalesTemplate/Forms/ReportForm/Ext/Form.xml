@@ -54,7 +54,7 @@
 	<Attributes>
 		<Attribute name="Report" id="1">
 			<Type>
-				<v8:Type>cfg:ReportObject.Sales</v8:Type>
+				<v8:Type>cfg:ReportObject.SalesTemplate</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
 		</Attribute>

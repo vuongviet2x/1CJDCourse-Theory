@@ -40,4 +40,3 @@ Procedure CheckAmountOfProducts(Products, Cancel) Export
 	EndDo;
 	
 EndProcedure
-
