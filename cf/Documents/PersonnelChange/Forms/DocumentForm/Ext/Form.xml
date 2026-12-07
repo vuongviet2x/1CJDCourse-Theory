@@ -7,6 +7,7 @@
 	<Events>
 		<Event name="AfterWriteAtServer">AfterWriteAtServer</Event>
 		<Event name="BeforeWriteAtServer">BeforeWriteAtServer</Event>
+		<Event name="OnCreateAtServer">OnCreateAtServer</Event>
 	</Events>
 	<ChildItems>
 		<UsualGroup name="Header" id="1">
@@ -120,6 +121,9 @@
 					<EditMode>EnterOnInput</EditMode>
 					<ContextMenu name="ChangesEmployeeContextMenu" id="36"/>
 					<ExtendedTooltip name="ChangesEmployeeExtendedTooltip" id="37"/>
+					<Events>
+						<Event name="OnChange">ChangesEmployeeOnChange</Event>
+					</Events>
 				</InputField>
 				<InputField name="ChangesPosition" id="38">
 					<DataPath>Object.Changes.Position</DataPath>

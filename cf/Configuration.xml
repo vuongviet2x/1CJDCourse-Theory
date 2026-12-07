@@ -248,6 +248,10 @@
 			<Subsystem>HRM</Subsystem>
 			<Subsystem>Bank</Subsystem>
 			<Subsystem>Sales</Subsystem>
+			<CommonModule>CommonClient</CommonModule>
+			<CommonModule>CommonServer</CommonModule>
+			<CommonModule>CommonClientServer</CommonModule>
+			<CommonModule>CommonServerCall</CommonModule>
 			<Catalog>BankAccounts</Catalog>
 			<Catalog>Banks</Catalog>
 			<Catalog>Cities</Catalog>
@@ -256,7 +260,11 @@
 			<Catalog>Positions</Catalog>
 			<Catalog>StructuralUnits</Catalog>
 			<Catalog>Carriers</Catalog>
+			<Catalog>Counterparties</Catalog>
+			<Catalog>CounterpartyContracts</Catalog>
+			<Catalog>Products</Catalog>
 			<Document>PersonnelChange</Document>
+			<Document>SalesInvoice</Document>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>
 		</ChildObjects>

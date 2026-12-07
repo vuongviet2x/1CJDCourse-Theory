@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="FormCommandBar" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="GroupHeader" id="46">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="GroupHeaderExtendedTooltip" id="47"/>
+			<ChildItems>
+				<UsualGroup name="GroupLeft" id="48">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Group left</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="GroupLeftExtendedTooltip" id="49"/>
+					<ChildItems>
+						<UsualGroup name="GroupNumberDate" id="44">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="GroupNumberDateExtendedTooltip" id="45"/>
+							<ChildItems>
+								<InputField name="Number" id="1">
+									<DataPath>Object.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="NumberContextMenu" id="2"/>
+									<ExtendedTooltip name="NumberExtendedTooltip" id="3"/>
+								</InputField>
+								<InputField name="Date" id="4">
+									<DataPath>Object.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="DateContextMenu" id="5"/>
+									<ExtendedTooltip name="DateExtendedTooltip" id="6"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="Company" id="7">
+							<DataPath>Object.Company</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>32</MaxWidth>
+							<ContextMenu name="CompanyContextMenu" id="8"/>
+							<ExtendedTooltip name="CompanyExtendedTooltip" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="GroupRight" id="50">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Group right</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="GroupRightExtendedTooltip" id="51"/>
+					<ChildItems>
+						<InputField name="Customer" id="10">
+							<DataPath>Object.Customer</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>30</MaxWidth>
+							<ContextMenu name="CustomerContextMenu" id="11"/>
+							<ExtendedTooltip name="CustomerExtendedTooltip" id="12"/>
+							<Events>
+								<Event name="OnChange">CustomerOnChange</Event>
+							</Events>
+						</InputField>
+						<InputField name="Contract" id="13">
+							<DataPath>Object.Contract</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>30</MaxWidth>
+							<ChoiceParameterLinks>
+								<xr:Link>
+									<xr:Name>Filter.Owner</xr:Name>
+									<xr:DataPath xsi:type="xs:string">Object.Customer</xr:DataPath>
+									<xr:ValueChange>Clear</xr:ValueChange>
+								</xr:Link>
+							</ChoiceParameterLinks>
+							<ContextMenu name="ContractContextMenu" id="14"/>
+							<ExtendedTooltip name="ContractExtendedTooltip" id="15"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Products" id="16">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Object.Products</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ProductsContextMenu" id="17"/>
+			<AutoCommandBar name="ProductsCommandBar" id="18"/>
+			<ExtendedTooltip name="ProductsExtendedTooltip" id="19"/>
+			<SearchStringAddition name="ProductsSearchString" id="20">
+				<AdditionSource>
+					<Item>Products</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ProductsSearchStringContextMenu" id="21"/>
+				<ExtendedTooltip name="ProductsSearchStringExtendedTooltip" id="22"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ProductsViewStatus" id="23">
+				<AdditionSource>
+					<Item>Products</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ProductsViewStatusContextMenu" id="24"/>
+				<ExtendedTooltip name="ProductsViewStatusExtendedTooltip" id="25"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ProductsSearchControl" id="26">
+				<AdditionSource>
+					<Item>Products</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ProductsSearchControlContextMenu" id="27"/>
+				<ExtendedTooltip name="ProductsSearchControlExtendedTooltip" id="28"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ProductsLineNumber" id="29">
+					<DataPath>Object.Products.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ProductsLineNumberContextMenu" id="30"/>
+					<ExtendedTooltip name="ProductsLineNumberExtendedTooltip" id="31"/>
+				</LabelField>
+				<InputField name="ProductsProduct" id="32">
+					<DataPath>Object.Products.Product</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ProductsProductContextMenu" id="33"/>
+					<ExtendedTooltip name="ProductsProductExtendedTooltip" id="34"/>
+					<Events>
+						<Event name="OnChange">ProductsProductOnChange</Event>
+					</Events>
+				</InputField>
+				<InputField name="ProductsQuantity" id="35">
+					<DataPath>Object.Products.Quantity</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ProductsQuantityContextMenu" id="36"/>
+					<ExtendedTooltip name="ProductsQuantityExtendedTooltip" id="37"/>
+					<Events>
+						<Event name="OnChange">ProductsQuantityOnChange</Event>
+					</Events>
+				</InputField>
+				<InputField name="ProductsPrice" id="38">
+					<DataPath>Object.Products.Price</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ProductsPriceContextMenu" id="39"/>
+					<ExtendedTooltip name="ProductsPriceExtendedTooltip" id="40"/>
+					<Events>
+						<Event name="OnChange">ProductsPriceOnChange</Event>
+					</Events>
+				</InputField>
+				<InputField name="ProductsAmount" id="41">
+					<DataPath>Object.Products.Amount</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ProductsAmountContextMenu" id="42"/>
+					<ExtendedTooltip name="ProductsAmountExtendedTooltip" id="43"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Object" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.SalesInvoice</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Object.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>
