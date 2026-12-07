@@ -103,3 +103,11 @@ Procedure DeleteAttributeFromChecking(CheckedAttributes, AttributeToDelete)
 
 EndProcedure
 
+
+Procedure Filling(FillingData, FillingText, StandardProcessing)
+	
+	Company 	= Constants.DefaultCompany.Get();
+	BankAccount = Constants.DefaultBankAccount.Get();
+	
+EndProcedure
+

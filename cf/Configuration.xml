@@ -249,7 +249,7 @@
 			<Subsystem>Bank</Subsystem>
 			<Subsystem>Purchases</Subsystem>
 			<Subsystem>Sales</Subsystem>
-			<Subsystem>Administration</Subsystem>
+			<Subsystem>Settings</Subsystem>
 			<CommonPicture>HrmSubsystem</CommonPicture>
 			<CommonPicture>BankSubsystem</CommonPicture>
 			<CommonPicture>SalesSubsystem</CommonPicture>
@@ -261,7 +261,10 @@
 			<CommonModule>CommonServer</CommonModule>
 			<CommonModule>CommonClientServer</CommonModule>
 			<CommonModule>CommonServerCall</CommonModule>
+			<Constant>DefaultCompany</Constant>
+			<Constant>DefaultBankAccount</Constant>
 			<CommonForm>WelcomeForm</CommonForm>
+			<CommonForm>DefaultValues</CommonForm>
 			<Catalog>BankAccounts</Catalog>
 			<Catalog>Banks</Catalog>
 			<Catalog>Carriers</Catalog>
@@ -276,17 +279,22 @@
 			<Catalog>StructuralUnits</Catalog>
 			<Catalog>Users</Catalog>
 			<Catalog>Warehouses</Catalog>
+			<Catalog>ObjectsPropertiesValues</Catalog>
 			<Document>PersonnelChange</Document>
 			<Document>PurchaseInvoice</Document>
 			<Document>SalesInvoice</Document>
 			<Document>ReturnOfGoodsFromCustomer</Document>
+			<DocumentJournal>PurchasesAndSales</DocumentJournal>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>
 			<Enum>ProductTypes</Enum>
 			<Enum>SalesInvoiceStates</Enum>
+			<Enum>CharacteristicsObjectTypes</Enum>
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
+			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
 			<AccumulationRegister>GoodsInWarehouses</AccumulationRegister>
 			<AccumulationRegister>Sales</AccumulationRegister>
+			<ChartOfCharacteristicTypes>AdditionalAttributesAndProperties</ChartOfCharacteristicTypes>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

@@ -161,6 +161,11 @@
 							<ContextMenu name="ContractContextMenu" id="14"/>
 							<ExtendedTooltip name="ContractExtendedTooltip" id="15"/>
 						</InputField>
+						<InputField name="BankAccount" id="142">
+							<DataPath>Object.BankAccount</DataPath>
+							<ContextMenu name="BankAccountContextMenu" id="143"/>
+							<ExtendedTooltip name="BankAccountExtendedTooltip" id="144"/>
+						</InputField>
 					</ChildItems>
 				</UsualGroup>
 			</ChildItems>

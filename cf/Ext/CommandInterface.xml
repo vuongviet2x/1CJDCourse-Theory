@@ -5,6 +5,6 @@
 		<Subsystem>Subsystem.HRM</Subsystem>
 		<Subsystem>Subsystem.Purchases</Subsystem>
 		<Subsystem>Subsystem.Sales</Subsystem>
-		<Subsystem>Subsystem.Administration</Subsystem>
+		<Subsystem>Subsystem.Settings</Subsystem>
 	</SubsystemsOrder>
 </CommandInterface>

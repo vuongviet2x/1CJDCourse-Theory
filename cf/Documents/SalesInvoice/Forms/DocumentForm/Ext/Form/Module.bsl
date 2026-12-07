@@ -8,7 +8,7 @@ EndProcedure
 Procedure CustomerOnChange(Item)
 	
 	FillMainContractAtServer();
-	
+
 EndProcedure
 
 &AtServer

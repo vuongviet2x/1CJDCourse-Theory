@@ -22,6 +22,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.PurchaseInvoice</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.GoodsInWarehouses</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Warehouses</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.DefaultCompany</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DocumentJournal.PurchasesAndSales</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
