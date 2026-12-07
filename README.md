@@ -2,7 +2,7 @@
 
 Cấu hình 1C:Enterprise dùng trong phần **lý thuyết** của khóa 24 bài và bài Extensions. Repo dành cho người học muốn xem trọn cấu hình đằng sau các ví dụ trong bài giảng.
 
-Repo **không có lời giải bài thực hành**. Phần thực hành bạn tự làm, có thể hỏi gia sư AI của khóa để được gợi ý.
+Repo **không chứa các nhánh lời giải bài thực hành**. Lý thuyết và thực hành dùng chung một bài toán bán hàng, nên một số object như `SalesInvoice` hay `GoodsInWarehouses` xuất hiện ở cả hai. Phần thực hành bạn tự làm, có thể hỏi gia sư AI của khóa để được gợi ý.
 
 ## Cách dùng
 
