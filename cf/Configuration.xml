@@ -247,26 +247,41 @@
 			<Language>English</Language>
 			<Subsystem>HRM</Subsystem>
 			<Subsystem>Bank</Subsystem>
+			<Subsystem>Purchases</Subsystem>
 			<Subsystem>Sales</Subsystem>
+			<Subsystem>Administration</Subsystem>
+			<CommonPicture>HrmSubsystem</CommonPicture>
+			<CommonPicture>BankSubsystem</CommonPicture>
+			<CommonPicture>SalesSubsystem</CommonPicture>
+			<CommonPicture>SettingsSubsystem</CommonPicture>
+			<CommonPicture>PurchasesSubsystem</CommonPicture>
+			<Role>Accountant</Role>
+			<Role>SalesManager</Role>
 			<CommonModule>CommonClient</CommonModule>
 			<CommonModule>CommonServer</CommonModule>
 			<CommonModule>CommonClientServer</CommonModule>
 			<CommonModule>CommonServerCall</CommonModule>
+			<CommonForm>WelcomeForm</CommonForm>
 			<Catalog>BankAccounts</Catalog>
 			<Catalog>Banks</Catalog>
-			<Catalog>Cities</Catalog>
-			<Catalog>Employees</Catalog>
-			<Catalog>Companies</Catalog>
-			<Catalog>Positions</Catalog>
-			<Catalog>StructuralUnits</Catalog>
 			<Catalog>Carriers</Catalog>
+			<Catalog>Cities</Catalog>
+			<Catalog>Companies</Catalog>
+			<Catalog>Contacts</Catalog>
 			<Catalog>Counterparties</Catalog>
 			<Catalog>CounterpartyContracts</Catalog>
+			<Catalog>Employees</Catalog>
+			<Catalog>Positions</Catalog>
 			<Catalog>Products</Catalog>
+			<Catalog>StructuralUnits</Catalog>
+			<Catalog>Users</Catalog>
 			<Document>PersonnelChange</Document>
+			<Document>PurchaseInvoice</Document>
 			<Document>SalesInvoice</Document>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>
+			<Enum>ProductTypes</Enum>
+			<Enum>SalesInvoiceStates</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

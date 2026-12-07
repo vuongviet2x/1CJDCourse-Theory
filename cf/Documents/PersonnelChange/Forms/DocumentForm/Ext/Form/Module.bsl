@@ -34,3 +34,14 @@ Function EmployeeIsOldEnough(Employee, Date)
 	Return DateOfBirth <= AddMonth(Date, -16 * 12);
 	
 EndFunction
+
+&AtClient
+Procedure ChangesEmployeeStartChoice(Item, ChoiceData, StandardProcessing)
+	
+	StandardProcessing = False;
+	
+	OpenParameters = New Structure("Filter", New Structure("Gender", PredefinedValue("Enum.Gender.Female")));
+	
+	OpenForm("Catalog.Employees.ChoiceForm", OpenParameters, Item);
+	
+EndProcedure

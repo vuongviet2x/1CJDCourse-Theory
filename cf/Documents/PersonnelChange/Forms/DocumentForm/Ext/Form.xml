@@ -34,21 +34,31 @@
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="LeftColumnExtendedTooltip" id="4"/>
 					<ChildItems>
-						<InputField name="Number" id="5">
-							<DataPath>Object.Number</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<ContextMenu name="NumberContextMenu" id="6"/>
-							<ExtendedTooltip name="NumberExtendedTooltip" id="7"/>
-						</InputField>
-						<InputField name="Date" id="8">
-							<DataPath>Object.Date</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<ContextMenu name="DateContextMenu" id="9"/>
-							<ExtendedTooltip name="DateExtendedTooltip" id="10"/>
-						</InputField>
+						<UsualGroup name="GroupNumberDate" id="47">
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="GroupNumberDateExtendedTooltip" id="48"/>
+							<ChildItems>
+								<InputField name="Number" id="5">
+									<DataPath>Object.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="NumberContextMenu" id="6"/>
+									<ExtendedTooltip name="NumberExtendedTooltip" id="7"/>
+								</InputField>
+								<InputField name="Date" id="8">
+									<DataPath>Object.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="DateContextMenu" id="9"/>
+									<ExtendedTooltip name="DateExtendedTooltip" id="10"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
 						<InputField name="Company" id="13">
 							<DataPath>Object.Company</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>32</MaxWidth>
 							<ContextMenu name="CompanyContextMenu" id="14"/>
 							<ExtendedTooltip name="CompanyExtendedTooltip" id="15"/>
 						</InputField>
@@ -123,6 +133,7 @@
 					<ExtendedTooltip name="ChangesEmployeeExtendedTooltip" id="37"/>
 					<Events>
 						<Event name="OnChange">ChangesEmployeeOnChange</Event>
+						<Event name="StartChoice">ChangesEmployeeStartChoice</Event>
 					</Events>
 				</InputField>
 				<InputField name="ChangesPosition" id="38">

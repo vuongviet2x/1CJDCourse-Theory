@@ -1,4 +1,9 @@
 ﻿
+&AtServer
+Procedure OnCreateAtServer(Cancel, StandardProcessing)
+
+EndProcedure
+
 &AtClient
 Procedure CustomerOnChange(Item)
 	
@@ -20,7 +25,8 @@ EndProcedure
 Procedure ProductsQuantityOnChange(Item)
 	
 	FillAmountInProductsRow();
-	OnProductOrQuantityChange();
+
+	OnProductOrQuantityChangeAtServer();
 	
 EndProcedure
 
@@ -43,14 +49,16 @@ EndProcedure
 
 &AtClient
 Procedure ProductsProductOnChange(Item)
-	OnProductOrQuantityChange();
+		
+	OnProductOrQuantityChangeAtServer();
+	
 EndProcedure
 
-&AtClient
-Procedure OnProductOrQuantityChange()
+&AtServer
+Procedure OnProductOrQuantityChangeAtServer()
 
 	CalculateWeightAtServer();
-
+		
 EndProcedure
 
 &AtServer
@@ -71,3 +79,48 @@ Function WeightOfProduct(Product)
 	Return Product.Weight;
 
 EndFunction
+
+&AtClient
+Procedure PickProducts(Command)
+	PickProductsToTable(Items.Products, PredefinedValue("Enum.ProductTypes.Product"));
+EndProcedure
+
+&AtClient
+Procedure PickServices(Command)
+	PickProductsToTable(Items.Services, PredefinedValue("Enum.ProductTypes.Service"));
+EndProcedure
+
+&AtClient
+Procedure PickProductsToTable(TableItem, ProductType)
+
+	OpenForm(
+		"Catalog.Products.ChoiceForm",
+		New Structure("MultipleChoice, CloseOnChoise, Filter", False, False, New Structure("Type", ProductType)),
+		TableItem
+	);
+
+EndProcedure
+
+&AtClient
+Procedure ProductsChoiceProcessing(Item, SelectedValue, StandardProcessing)
+	
+	FoundRows = Object.Products.FindRows(New Structure("Product", SelectedValue));
+	If FoundRows.Count() = 0 Then
+		NewRow = Object.Products.Add();
+		NewRow.Product = SelectedValue;
+		NewRow.Quantity = 1;
+	EndIf;
+	
+EndProcedure
+
+&AtClient
+Procedure ServicesChoiceProcessing(Item, SelectedValue, StandardProcessing)
+	
+	FoundRows = Object.Services.FindRows(New Structure("Product", SelectedValue));
+	If FoundRows.Count() = 0 Then
+		NewRow = Object.Services.Add();
+		NewRow.Product = SelectedValue;
+		NewRow.Quantity = 1;
+	EndIf;
+	
+EndProcedure
