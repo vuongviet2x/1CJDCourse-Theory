@@ -28,5 +28,59 @@ Procedure Filling(FillingData, StandardProcessing)
 	//}}__CREATE_BASED_ON_WIZARD
 EndProcedure
 
+Procedure Posting(Cancel, PostingMode)
 
+	RegisterRecords.GoodsInWarehouses.Write = True;
+	RegisterRecords.Sales.Write = True;
+	
+	For Each CurRowProducts In Products Do
+		Record = RegisterRecords.GoodsInWarehouses.Add();
+		Record.RecordType = AccumulationRecordType.Receipt;
+		Record.Period = Date;
+		Record.Product = CurRowProducts.Product;
+		Record.Warehouse = Warehouse;
+		Record.Quantity = CurRowProducts.Quantity;
+		Record.Amount = CurRowProducts.Amount;
 
+		Record = RegisterRecords.Sales.Add();
+		Record.Period = Date;
+		Record.Product = CurRowProducts.Product;
+		Record.Customer = Customer;
+		Record.Amount = CurRowProducts.Amount;
+	EndDo;
+
+	For Each CurRowServices In Services Do
+		Record = RegisterRecords.Sales.Add();
+		Record.Period = Date;
+		Record.Product = CurRowServices.Service;
+		Record.Customer = Customer;
+		Record.Amount = CurRowServices.Amount;
+	EndDo;
+	
+EndProcedure
+
+Procedure FillCheckProcessing(Cancel, CheckedAttributes)
+	
+	If Products.Count() > 0 Then
+		DeleteAttributeFromChecking(CheckedAttributes, "Services");
+	ElsIf Services.Count() > 0 Then	
+		DeleteAttributeFromChecking(CheckedAttributes, "Products");
+	EndIf;
+
+	// Turn off checking by the platform
+	DeleteAttributeFromChecking(CheckedAttributes, "Products.Amount");
+
+	Sales.CheckAmountOfProducts(Products, Cancel);
+	
+EndProcedure
+
+Procedure DeleteAttributeFromChecking(CheckedAttributes, AttributeToDelete)
+
+	IndexOfAttribute = CheckedAttributes.Find(AttributeToDelete);
+	If IndexOfAttribute <> Undefined Then
+	
+		CheckedAttributes.Delete(IndexOfAttribute);
+	
+	EndIf;
+
+EndProcedure

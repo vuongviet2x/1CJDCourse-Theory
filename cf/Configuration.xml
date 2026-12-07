@@ -261,6 +261,11 @@
 			<CommonModule>CommonServer</CommonModule>
 			<CommonModule>CommonClientServer</CommonModule>
 			<CommonModule>CommonServerCall</CommonModule>
+			<CommonModule>CommonServerPrivileged</CommonModule>
+			<CommonModule>Sales</CommonModule>
+			<CommonCommand>CalculateCost</CommonCommand>
+			<CommonCommand>CalculateFinancialResult</CommonCommand>
+			<CommandGroup>SalesCalculations</CommandGroup>
 			<Constant>DefaultCompany</Constant>
 			<Constant>DefaultBankAccount</Constant>
 			<CommonForm>WelcomeForm</CommonForm>
@@ -274,16 +279,16 @@
 			<Catalog>Counterparties</Catalog>
 			<Catalog>CounterpartyContracts</Catalog>
 			<Catalog>Employees</Catalog>
+			<Catalog>ObjectsPropertiesValues</Catalog>
 			<Catalog>Positions</Catalog>
 			<Catalog>Products</Catalog>
 			<Catalog>StructuralUnits</Catalog>
 			<Catalog>Users</Catalog>
 			<Catalog>Warehouses</Catalog>
-			<Catalog>ObjectsPropertiesValues</Catalog>
 			<Document>PersonnelChange</Document>
 			<Document>PurchaseInvoice</Document>
-			<Document>SalesInvoice</Document>
 			<Document>ReturnOfGoodsFromCustomer</Document>
+			<Document>SalesInvoice</Document>
 			<DocumentJournal>PurchasesAndSales</DocumentJournal>
 			<Enum>Gender</Enum>
 			<Enum>OperationKindsPersonnelChange</Enum>

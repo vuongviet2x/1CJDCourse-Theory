@@ -33,6 +33,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.DefaultValues</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.DefaultBankAccount</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DocumentJournal.PurchasesAndSales</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommandGroup.SalesCalculations</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.CalculateCost</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.CalculateFinancialResult</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

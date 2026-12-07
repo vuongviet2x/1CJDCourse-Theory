@@ -60,35 +60,3 @@ Function ContractSumsByCounterparties() Export
 	ValueTable = QueryResult.Unload();
 	
 EndFunction
-
-Procedure Qu()
-
-	Query = New Query;
-	Query.Text = 
-	"SELECT
-	|	PurchaseInvoiceProducts.Product AS Product,
-	|	SUM(PurchaseInvoiceProducts.Quantity) AS Quantity
-	|FROM
-	|	Document.PurchaseInvoice.Products AS PurchaseInvoiceProducts
-	|WHERE
-	|	PurchaseInvoiceProducts.Ref.Posted
-	|
-	|GROUP BY
-	|	PurchaseInvoiceProducts.Product
-	|;
-	|
-	|////////////////////////////////////////////////////////////////////////////////
-	|SELECT
-	|	SalesInvoiceProducts.Product AS Product,
-	|	SUM(SalesInvoiceProducts.Quantity) AS Quantity
-	|FROM
-	|	Document.SalesInvoice.Products AS SalesInvoiceProducts
-	|WHERE
-	|	SalesInvoiceProducts.Ref.Posted
-	|
-	|GROUP BY
-	|	SalesInvoiceProducts.Product";
-
-	QueryBatch = Query.ExecuteBatch();
-
-EndProcedure

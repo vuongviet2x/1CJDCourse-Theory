@@ -51,44 +51,7 @@ Procedure FillCheckProcessing(Cancel, CheckedAttributes)
 	// Turn off checking by the platform
 	DeleteAttributeFromChecking(CheckedAttributes, "Products.Amount");
 	
-	Query = New Query;
-	Query.Text = 
-	"SELECT
-	|	Products.LineNumber AS LineNumber,
-	|	Products.Product AS Product,
-	|	Products.Amount AS Amount
-	|INTO TempTableProducts
-	|FROM
-	|	&Products AS Products
-	|;
-	|
-	|////////////////////////////////////////////////////////////////////////////////
-	|SELECT
-	|	TempTableProducts.LineNumber AS LineNumber,
-	|	TempTableProducts.Product AS Product,
-	|	TempTableProducts.Amount AS Amount
-	|FROM
-	|	TempTableProducts AS TempTableProducts
-	|		INNER JOIN Catalog.Products AS Products
-	|		ON TempTableProducts.Product = Products.Ref
-	|WHERE
-	|	NOT Products.Promotional
-	|	AND TempTableProducts.Amount = 0";
-	
-	Query.SetParameter("Products", Products);
-	
-	// Execute query and select data from the query result
-	Selection = Query.Execute().Select();
-	While Selection.Next() Do
-		
-		MessageText = StrTemplate(
-			"The ""Amount"" is required on line %1 of the ""Products"" list.",
-			Selection.LineNumber
-		);
-		Message(MessageText);
-		Cancel = True;
-		
-	EndDo;
+	Sales.CheckAmountOfProducts(Products, Cancel);
 	
 EndProcedure
 
@@ -103,11 +66,53 @@ Procedure DeleteAttributeFromChecking(CheckedAttributes, AttributeToDelete)
 
 EndProcedure
 
-
 Procedure Filling(FillingData, FillingText, StandardProcessing)
 	
 	Company 	= Constants.DefaultCompany.Get();
 	BankAccount = Constants.DefaultBankAccount.Get();
 	
+	If TypeOf(FillingData) = Type("Structure") Then
+		
+		If FillingData.Property("Products") Then
+			
+			FillProductAndServices(FillingData.Products);
+			
+		EndIf;
+	
+	EndIf;
+	
 EndProcedure
 
+Procedure FillProductAndServices(ProductsAndServices)
+	
+	Query = New Query;
+	Query.Text = 
+	"SELECT
+	|	Products.Ref AS Product,
+	|	1 AS Quantity
+	|FROM
+	|	Catalog.Products AS Products
+	|WHERE
+	|	Products.Ref IN(&ProductsAndServices)
+	|	AND Products.Type = &Product
+	|;
+	|
+	|////////////////////////////////////////////////////////////////////////////////
+	|SELECT
+	|	Products.Ref AS Service,
+	|	1 AS Quantity
+	|FROM
+	|	Catalog.Products AS Products
+	|WHERE
+	|	Products.Ref IN(&ProductsAndServices)
+	|	AND Products.Type = &Service";
+	
+	Query.SetParameter("ProductsAndServices", 	ProductsAndServices);
+	Query.SetParameter("Product", 				Enums.ProductTypes.Product);
+	Query.SetParameter("Service", 				Enums.ProductTypes.Service);
+	
+	Results = Query.ExecuteBatch();
+	Products.Load(Results[0].Unload());
+	Services.Load(Results[1].Unload());
+	
+EndProcedure
