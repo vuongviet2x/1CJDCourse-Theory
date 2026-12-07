@@ -2,6 +2,7 @@
 &AtServer
 Procedure OnCreateAtServer(Cancel, StandardProcessing)
 
+	
 EndProcedure
 
 &AtClient
@@ -82,7 +83,10 @@ EndFunction
 
 &AtClient
 Procedure Pick(Command)
-	OpenForm("Catalog.Products.ChoiceForm", New Structure("ChoiceMode, CloseOnChoice", True, False), Items.Products);
+	
+	FormOpenParameters = New Structure("ChoiceMode, CloseOnChoice", True, False);
+	OpenForm("Catalog.Products.ChoiceForm", FormOpenParameters, Items.Products);
+	
 EndProcedure
 
 &AtClient
@@ -101,4 +105,9 @@ Procedure ProductsChoiceProcessing(Item, SelectedValue, StandardProcessing)
 		
 	EndIf;
 	
+EndProcedure
+
+&AtClient
+Procedure ProductsOnChange(Item)
+	Message("On change");
 EndProcedure

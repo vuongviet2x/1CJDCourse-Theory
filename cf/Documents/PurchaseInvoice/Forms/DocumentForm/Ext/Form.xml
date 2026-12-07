@@ -191,6 +191,7 @@
 					</SearchControlAddition>
 					<Events>
 						<Event name="ChoiceProcessing">ProductsChoiceProcessing</Event>
+						<Event name="OnChange">ProductsOnChange</Event>
 					</Events>
 					<ChildItems>
 						<LabelField name="ProductsLineNumber" id="29">

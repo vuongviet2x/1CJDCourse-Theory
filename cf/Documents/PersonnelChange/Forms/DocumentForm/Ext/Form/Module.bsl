@@ -2,11 +2,7 @@
 &AtServer
 Procedure OnCreateAtServer(Cancel, StandardProcessing)
 	
-	If Object.Ref.IsEmpty() Then
-	
-		
-	
-	EndIf;
+	Month = "January 2024";
 	
 EndProcedure
 
@@ -38,10 +34,30 @@ EndFunction
 &AtClient
 Procedure ChangesEmployeeStartChoice(Item, ChoiceData, StandardProcessing)
 	
-	StandardProcessing = False;
-	
-	OpenParameters = New Structure("Filter", New Structure("Gender", PredefinedValue("Enum.Gender.Female")));
-	
-	OpenForm("Catalog.Employees.ChoiceForm", OpenParameters, Item);
+	If Object.OperationKind = PredefinedValue("Enum.OperationKindsPersonnelChange.Dismissal") Then
+		StandardProcessing = False;
+		
+		OpenParameters = New Structure("Filter", New Structure("Date, Company", Object.Date, Object.Company));
+		
+		OpenForm("Catalog.Employees.Form.WorkingEmployees", OpenParameters, Item);
+	EndIf;
+
+	//FillChoiceData(ChoiceData);
+
+EndProcedure
+
+&AtServerNoContext
+Procedure FillChoiceData(ChoiceData)
+
+	ChoiceData = New ValueList;
+	Selection = Catalogs.Employees.Select();
+	Counter = 0;
+	While Selection.Next() Do
+		Counter = Counter + 1;
+		NewElement = ChoiceData.Add(Selection.Ref, Selection.Description);
+	EndDo;
 	
 EndProcedure
+
+
+

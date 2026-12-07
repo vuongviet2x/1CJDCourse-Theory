@@ -263,6 +263,8 @@
 			<CommonModule>CommonServerCall</CommonModule>
 			<CommonModule>CommonServerPrivileged</CommonModule>
 			<CommonModule>Sales</CommonModule>
+			<CommonModule>DocumentsCommonFilling</CommonModule>
+			<EventSubscription>FillDocumentCompany</EventSubscription>
 			<FunctionalOption>UseCharacteristics</FunctionalOption>
 			<FunctionalOption>CompanyPrefix</FunctionalOption>
 			<FunctionalOption>UseContracts</FunctionalOption>
@@ -304,6 +306,8 @@
 			<InformationRegister>CompaniesResponsiblePersons</InformationRegister>
 			<InformationRegister>ObjectsCharacteristicValues</InformationRegister>
 			<InformationRegister>CompanyAccountingSettings</InformationRegister>
+			<InformationRegister>DocumentStates</InformationRegister>
+			<InformationRegister>Employees</InformationRegister>
 			<AccumulationRegister>GoodsInWarehouses</AccumulationRegister>
 			<AccumulationRegister>Sales</AccumulationRegister>
 			<ChartOfCharacteristicTypes>AdditionalAttributesAndProperties</ChartOfCharacteristicTypes>

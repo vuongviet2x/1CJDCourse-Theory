@@ -49,6 +49,7 @@
 								<InputField name="Date" id="8">
 									<DataPath>Object.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<OpenButton>true</OpenButton>
 									<ContextMenu name="DateContextMenu" id="9"/>
 									<ExtendedTooltip name="DateExtendedTooltip" id="10"/>
 								</InputField>
@@ -58,7 +59,7 @@
 							<DataPath>Object.Company</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
-							<MaxWidth>32</MaxWidth>
+							<MaxWidth>34</MaxWidth>
 							<ContextMenu name="CompanyContextMenu" id="14"/>
 							<ExtendedTooltip name="CompanyExtendedTooltip" id="15"/>
 						</InputField>
@@ -71,6 +72,7 @@
 							<v8:content>Right column</v8:content>
 						</v8:item>
 					</Title>
+					<Group>Vertical</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="RightColumnExtendedTooltip" id="12"/>
@@ -78,8 +80,18 @@
 						<InputField name="OperationKind" id="16">
 							<DataPath>Object.OperationKind</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="OperationKindContextMenu" id="17"/>
 							<ExtendedTooltip name="OperationKindExtendedTooltip" id="18"/>
+						</InputField>
+						<InputField name="CheckTuning" id="49">
+							<DataPath>Month</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<SpinButton>true</SpinButton>
+							<ContextMenu name="CheckTuningContextMenu" id="50"/>
+							<ExtendedTooltip name="CheckTuningExtendedTooltip" id="51"/>
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
@@ -129,6 +141,7 @@
 				<InputField name="ChangesEmployee" id="35">
 					<DataPath>Object.Changes.Employee</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
 					<ContextMenu name="ChangesEmployeeContextMenu" id="36"/>
 					<ExtendedTooltip name="ChangesEmployeeExtendedTooltip" id="37"/>
 					<Events>
@@ -139,6 +152,10 @@
 				<InputField name="ChangesPosition" id="38">
 					<DataPath>Object.Changes.Position</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<DropListButton>true</DropListButton>
+					<ChoiceButton>false</ChoiceButton>
+					<ListChoiceMode>true</ListChoiceMode>
+					<QuickChoice>true</QuickChoice>
 					<ContextMenu name="ChangesPositionContextMenu" id="39"/>
 					<ExtendedTooltip name="ChangesPositionExtendedTooltip" id="40"/>
 				</InputField>
@@ -174,5 +191,29 @@
 				<Field>Object.RegisterRecords</Field>
 			</UseAlways>
 		</Attribute>
+		<Attribute name="Month" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Month</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.Employees.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
 </Form>

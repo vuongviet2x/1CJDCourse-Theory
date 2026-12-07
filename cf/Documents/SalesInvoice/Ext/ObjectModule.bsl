@@ -6,6 +6,33 @@ Procedure FillMainContract() Export
 	Else	
 		Contract = Undefined;
 	EndIf;
+
+EndProcedure
+
+Procedure BeforeWrite(Cancel, WriteMode, PostingMode)
+	
+	TotalAmount = Products.Total("Amount") + Services.Total("Amount");
+	
+	PreviousState = Ref.State;
+	
+	AdditionalProperties.Insert("StateWasChanged", State <> PreviousState);
+	
+EndProcedure
+
+Procedure OnWrite(Cancel)
+	
+	If AdditionalProperties.Property("StateWasChanged")
+		And AdditionalProperties.StateWasChanged Then
+	
+		RecordManager = InformationRegisters.DocumentStates.CreateRecordManager();
+		
+		RecordManager.Document 	= Ref;
+		RecordManager.State 	= State;
+		RecordManager.Period 	= CurrentSessionDate();
+		RecordManager.Author 	= Responsible;
+		
+		RecordManager.Write(True);
+	EndIf;
 	
 EndProcedure
 
@@ -47,7 +74,13 @@ Procedure FillCheckProcessing(Cancel, CheckedAttributes)
 	ElsIf Services.Count() > 0 Then	
 		DeleteAttributeFromChecking(CheckedAttributes, "Products");
 	EndIf;
-
+	
+	FunctionalOptionParatemets = New Structure("Company", Company);
+	
+	If Not GetFunctionalOption("UseContracts", FunctionalOptionParatemets) Then
+		DeleteAttributeFromChecking(CheckedAttributes, "Contract");
+	EndIf;
+	
 	// Turn off checking by the platform
 	DeleteAttributeFromChecking(CheckedAttributes, "Products.Amount");
 	
@@ -68,7 +101,6 @@ EndProcedure
 
 Procedure Filling(FillingData, FillingText, StandardProcessing)
 	
-	Company 	= Constants.DefaultCompany.Get();
 	BankAccount = Constants.DefaultBankAccount.Get();
 	
 	If TypeOf(FillingData) = Type("Structure") Then
