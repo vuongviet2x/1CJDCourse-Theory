@@ -255,6 +255,10 @@
 			<CommonPicture>SalesSubsystem</CommonPicture>
 			<CommonPicture>SettingsSubsystem</CommonPicture>
 			<CommonPicture>PurchasesSubsystem</CommonPicture>
+			<Role>Administration</Role>
+			<Role>FullAccess</Role>
+			<Role>InteractiveOpenExtReportsAndDataProcessors</Role>
+			<Role>SalesManager</Role>
 			<CommonModule>CommonClient</CommonModule>
 			<CommonModule>CommonServer</CommonModule>
 			<CommonModule>CommonClientServer</CommonModule>

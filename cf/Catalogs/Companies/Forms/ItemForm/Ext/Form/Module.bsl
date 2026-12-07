@@ -50,7 +50,7 @@ EndProcedure
 
 &AtServer
 Procedure UpdateResponsiblePersons(Company)
-
+	
 	Period = CurrentSessionDate();
 	
 	ResponsiblePersons = ResponsiblePersons(Period, Company);
@@ -71,7 +71,7 @@ Procedure UpdateResponsiblePersons(Company)
 		RecordManager.Write(True);
 		
 	EndIf;
-
+	
 EndProcedure
 
 &AtServerNoContext
